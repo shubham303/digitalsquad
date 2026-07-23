@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Digital Squad — global styles
+   Fonts loaded via next/font in the root layout (CSS vars).
+   ============================================================ */
+
+:root {
+  --background: #fffdfa;
+  --foreground: #15190d;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-feature-settings: 'ss01', 'cv01';
+}
+
+/* Selection */
+::selection {
+  background: #ed264b;
+  color: #fffdfa;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f7f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc7bf;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ed264b;
+}
+
+@layer components {
+  /* Layout containers */
+  .container-site {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12;
+  }
+
+  /* Eyebrow / label text */
+  .eyebrow {
+    @apply font-mono text-eyebrow uppercase tracking-[0.12em] text-ink-slate;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3
+           text-body-sm font-medium transition-all duration-200
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-red focus-visible:ring-offset-2;
+  }
+  .btn-primary {
+    @apply btn bg-red text-cream-100 hover:bg-red-dark hover:shadow-lg hover:shadow-red/20;
+  }
+  .btn-secondary {
+    @apply btn border border-ink/15 bg-transparent text-ink hover:border-ink hover:bg-ink hover:text-cream-100;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-cream-100 hover:bg-ink-soft;
+  }
+
+  /* Card */
+  .card {
+    @apply rounded-3xl border border-ink/10 bg-cream-100 p-6 transition-all duration-300;
+    border-color: rgb(21 25 13 / 0.08);
+  }
+  .card:hover {
+    border-color: rgb(21 25 13 / 0.15);
+    @apply shadow-xl;
+  }
+
+  /* Section spacing */
+  .section {
+    @apply py-16 sm:py-20 lg:py-28;
+  }
+
+  /* Italic editorial emphasis (signature look) */
+  .editorial-italic {
+    @apply font-serif italic;
+  }
+
+  /* Link underline animation */
+  .link-underline {
+    @apply relative inline-block;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 h-px w-0 bg-current transition-all duration-300;
+  }
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  /* Gradient text */
+  .text-gradient-red {
+    background: linear-gradient(135deg, #ed264b 0%, #fe6b00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+/* Prose styles for MDX blog/case-study content */
+.prose-ds {
+  @apply text-body text-ink/85;
+}
+.prose-ds h2 {
+  @apply mt-12 mb-4 font-serif text-h3 font-semibold text-ink;
+}
+.prose-ds h3 {
+  @apply mt-8 mb-3 text-h4 font-semibold text-ink;
+}
+.prose-ds h4 {
+  @apply mt-6 mb-2 text-h5 font-semibold text-ink;
+}
+.prose-ds p {
+  @apply mb-5;
+}
+.prose-ds ul {
+  @apply mb-5 ml-6 list-disc space-y-2;
+}
+.prose-ds ol {
+  @apply mb-5 ml-6 list-decimal space-y-2;
+}
+.prose-ds li {
+  @apply text-body;
+}
+.prose-ds a {
+  @apply font-medium text-red underline-offset-2 hover:underline;
+}
+.prose-ds blockquote {
+  @apply my-6 border-l-4 border-red pl-5 font-serif text-h5 italic text-ink/80;
+}
+.prose-ds img {
+  @apply my-8 rounded-2xl;
+}
+.prose-ds code {
+  @apply rounded bg-cream-300 px-1.5 py-0.5 font-mono text-body-sm text-red-dark;
+}
+.prose-ds pre {
+  @apply my-6 overflow-x-auto rounded-2xl bg-ink p-5 font-mono text-body-sm text-cream-200;
+}
+.prose-ds pre code {
+  @apply bg-transparent p-0 text-cream-200;
+}
+.prose-ds table {
+  @apply my-6 w-full border-collapse text-body-sm;
+}
+.prose-ds th {
+  @apply border border-cream-700 bg-cream-300 px-4 py-2 text-left font-semibold;
+}
+.prose-ds td {
+  @apply border border-cream-700 px-4 py-2;
+}
