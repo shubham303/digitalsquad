@@ -24,6 +24,14 @@ const HERO_WORDS = [
   'AI Visibility.',
 ]
 
+// Brand imagery from the original homepage hero (Webflow CDN)
+const HERO_IMAGES = [
+  'https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/6993bc1bc812dd648790b0fc_anvesh%20hyperios.webp',
+  'https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/6993c825dc0a1ee678b8115b_ChatGPT%20Image%20Feb%2017%2C%202026%2C%2009_44_44%20AM.png',
+  'https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/699b67acab1d6f06a7588b09_ChatGPT%20Image%20Feb%2023%2C%202026%2C%2004_31_24%20AM.png',
+  'https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/699b61b45dc389a21ff3a5f8_ChatGPT%20Image%20Feb%2023%2C%202026%2C%2004_05_57%20AM.png',
+]
+
 const STATS = [
   { value: '450+', label: 'Clients across APAC' },
   { value: '18', label: 'Years of growth expertise' },
@@ -87,6 +95,25 @@ export default function HomePage() {
                 See Our Work
               </Link>
             </div>
+          </div>
+
+          {/* Hero image collage */}
+          <div className="mt-16 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+            {HERO_IMAGES.map((src, i) => (
+              <div
+                key={src}
+                className={`group relative overflow-hidden rounded-3xl bg-cream-300 ${i === 0 ? 'aspect-[4/5] lg:row-span-2 lg:aspect-auto' : 'aspect-[4/3]'}`}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={src}
+                  alt="Digital Squad work"
+                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/20 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              </div>
+            ))}
           </div>
 
           {/* Trust bar */}
