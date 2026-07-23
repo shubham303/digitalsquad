@@ -1,0 +1,99 @@
+<section class="ds-form-wrap" id="contact">
+  <div class="ds-form-head">
+    <div class="ds-form-pill">CONTACT</div>
+    <h2 class="ds-form-title H2 No Margins">Speak to Our Team</h2>
+    <p class="ds-form-subtitle">
+      Please complete the following details so our team can understand your requirements and ensure alignment
+      before arranging a Discovery Call.
+    </p>
+  </div>
+
+  <div class="ds-card">
+    <div class="ds-success" id="dsSuccess">
+      <div class="ds-success-icon">&#10003;</div>
+      <p class="ds-success-title">Thank you!</p>
+      <p class="ds-success-text">Your submission has been received. Our team will be in touch shortly.</p>
+    </div>
+    <form id="dsStrategyForm">
+      <input type="hidden" name="_subject" value="New Website Lead - DSSG (Homepage)" />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value="table" />
+      <div class="ds-hp-field" aria-hidden="true">
+        <label for="dsHpWebsite">Website</label>
+        <input type="text" id="dsHpWebsite" name="_honey" autocomplete="off" tabindex="-1" />
+      </div>
+      <div class="ds-grid-2">
+        <div class="ds-field">
+          <label class="ds-label" for="fullName">Full Name</label>
+          <input class="ds-input" id="fullName" name="fullName" type="text" required placeholder="Your full name" />
+        </div>
+
+        <div class="ds-field">
+          <label class="ds-label" for="workEmail">Work Email</label>
+          <input class="ds-input" id="workEmail" name="workEmail" type="email" required placeholder="name@company.com" />
+        </div>
+
+        <div class="ds-field">
+          <label class="ds-label" for="companyName">Company Name</label>
+          <input class="ds-input" id="companyName" name="companyName" type="text" required placeholder="Company Inc." />
+        </div>
+
+        <div class="ds-field">
+          <label class="ds-label" for="websiteUrl">Website URL</label>
+          <input class="ds-input" id="websiteUrl" name="websiteUrl" type="text" required placeholder="www.company.com" />
+        </div>
+      </div>
+
+      <div class="ds-spacer"></div>
+
+      <div class="ds-field">
+        <div class="ds-label">Primary Objective</div>
+
+        <div class="ds-ms" id="dsPrimaryObjective">
+          <button type="button" class="ds-ms-trigger" aria-haspopup="listbox" aria-expanded="false">
+            Select objective(s)
+          </button>
+
+          <div class="ds-ms-menu" role="listbox" aria-multiselectable="true">
+            <label class="ds-ms-option"><input type="checkbox" value="Scale qualified pipeline"> Scale qualified pipeline</label>
+            <label class="ds-ms-option"><input type="checkbox" value="Increase revenue"> Increase revenue</label>
+            <label class="ds-ms-option"><input type="checkbox" value="Improve marketing ROI"> Improve marketing ROI</label>
+            <label class="ds-ms-option"><input type="checkbox" value="Launch / reposition"> Launch / reposition</label>
+            <label class="ds-ms-option"><input type="checkbox" value="Replace current agency"> Replace current agency</label>
+          </div>
+
+          <div class="ds-ms-hint">Select at least one.</div>
+          <div id="dsError" class="ds-error">Please select at least one Primary Objective.</div>
+
+          <input type="hidden" name="primaryObjective" id="primaryObjectiveHidden" required>
+        </div>
+      </div>
+
+      <div class="ds-spacer"></div>
+
+      <div class="ds-field">
+        <label class="ds-label" for="monthlyInvestment">Monthly Marketing Investment</label>
+        <select class="ds-select" id="monthlyInvestment" name="monthlyInvestment" required>
+          <option value="" selected disabled>Select range</option>
+          <option>$5k–$10k</option>
+          <option>$10k–$25k</option>
+          <option>$25k–$50k</option>
+          <option>$50k+</option>
+        </select>
+      </div>
+
+      <div class="ds-spacer"></div>
+
+      <div class="ds-field">
+        <label class="ds-label" for="challenge">Briefly describe your growth challenge</label>
+        <textarea class="ds-textarea" id="challenge" name="challenge" required
+          placeholder="2–3 lines max visible. What’s blocking growth right now?"></textarea>
+      </div>
+
+      <div class="ds-actions">
+        <button class="ds-btn" type="submit">Get a Tailored Growth Plan</button>
+        <div class="ds-microcopy">We partner with a limited number of brands per sector.</div>
+      </div>
+    </form>
+  </div>
+</section>

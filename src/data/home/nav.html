@@ -1,0 +1,822 @@
+<div nav-sticky="" class="master-navigation sticky div-block-3"><div data-w-id="c6ccb708-2860-7567-6fc2-b5d8774f36d2" data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar sticky w-nav"><div class="nav-container"><div class="left-nav"><div class="menu-button w-nav-button"><div class="menu-button-inner open"><div class="icon-menu w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 12 12" fill="none">
+  <path d="M2 6L10 6M2 9H10M2 3L10 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div></div><div class="menu-button-inner close"><div class="icon-menu w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none">
+  <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div></div></div><a href="/" aria-current="page" class="brand-navbar w-nav-brand w--current"><div class="logo-nav w-embed"><img src="https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/699532c76e46c71b51ac3165_Horizontal%20-%20DS%20black.png" alt="Digital Squad" height="40" style="display:block;"></div></a></div><nav role="navigation" class="nav-menu w-nav-menu"><div class="wrap-nav-links"><a href="#" class="nav-link w-inline-block"><div>Services</div></a><a href="#" class="nav-link w-inline-block"><div>Industries</div></a><a href="/case-studies" class="nav-link w-inline-block"><div class="text-block-3">Work</div></a><a href="/services/seo-agency-singapore" class="nav-link w-inline-block"><div>Resources</div></a><a href="/about" class="nav-link w-inline-block"><div>About </div></a></div><div class="w-embed w-script"><style>
+    .ds-dd-panel {
+      position: fixed;
+      left: 0;
+      right: 0;
+      top: 0;
+      z-index: 9995;
+      background: #fff;
+      box-shadow: 0 20px 50px rgba(0,0,0,.09);
+      border-top: 1px solid rgba(28,28,28,.06);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-4px);
+      transition: opacity .12s ease, transform .12s ease, visibility .12s ease;
+      font-family: inherit;
+      -webkit-font-smoothing: antialiased;
+      padding-top: 10px;
+      margin-top: -10px;
+    }
+  
+    .ds-dd-panel.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  
+    .ds-dd-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px clamp(24px, 4vw, 60px) 28px;
+    }
+  
+    #dsIndPanel .ds-dd-inner,
+    #dsResPanel .ds-dd-inner {
+      max-width: 1000px;
+    }
+  
+    .ds-dd-heading {
+      font-size: 10px !important;
+      font-weight: 600 !important;
+      letter-spacing: .16em !important;
+      text-transform: uppercase !important;
+      color: #e63946 !important;
+      margin: 0 0 16px 0 !important;
+      padding: 0 0 10px 0 !important;
+      border-bottom: 1px solid rgba(28,28,28,.06) !important;
+      font-family: inherit !important;
+      line-height: 1.4 !important;
+    }
+  
+    .ds-dd-link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 9px 0;
+      text-decoration: none !important;
+      color: #1c1c1c !important;
+      font-size: 14px !important;
+      font-weight: 500 !important;
+      line-height: 1.4 !important;
+      font-family: inherit !important;
+      transition: color .12s ease;
+      margin: 0 !important;
+    }
+  
+    .ds-dd-link:hover,
+    .ds-dd-link:focus-visible {
+      color: #e63946 !important;
+    }
+  
+    .ds-dd-link:focus-visible {
+      outline: 2px solid rgba(28,28,28,.3);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+  
+    .ds-dd-col {
+      padding: 0 28px;
+      border-right: 1px solid rgba(28,28,28,.06);
+    }
+  
+    .ds-dd-col:first-child { padding-left: 0; }
+    .ds-dd-col:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+  
+    .ds-dd-feat {
+      padding: 0 0 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+  
+    .ds-dd-feat-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #e63946;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(28,28,28,.06);
+      line-height: 1.4;
+      margin: 0;
+    }
+  
+    .ds-dd-card {
+      background: #f5f3ee;
+      border-radius: 12px;
+      padding: 22px;
+      text-decoration: none;
+      color: #1c1c1c;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: background .15s ease;
+      flex: 1;
+    }
+  
+    .ds-dd-card:hover,
+    .ds-dd-card:focus-visible {
+      background: #edeae2;
+    }
+  
+    .ds-dd-card:focus-visible {
+      outline: 2px solid rgba(28,28,28,.3);
+      outline-offset: 2px;
+    }
+  
+    .ds-dd-card-stat {
+      font-size: 22px !important;
+      font-weight: 700 !important;
+      line-height: 1.2 !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      transition: color .12s ease;
+    }
+  
+    .ds-dd-card:hover .ds-dd-card-stat {
+      color: #e63946 !important;
+    }
+  
+    .ds-dd-card-title {
+      font-size: 16px !important;
+      font-weight: 700 !important;
+      line-height: 1.3 !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+  
+    .ds-dd-card-desc {
+      font-size: 13px !important;
+      color: rgba(28,28,28,.6) !important;
+      line-height: 1.5 !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+  
+    .ds-dd-card-img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+  
+    .ds-dd-card-cta {
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      color: #1c1c1c !important;
+      margin-top: auto !important;
+      font-family: inherit !important;
+      padding: 0 !important;
+      transition: color .12s ease;
+    }
+  
+    .ds-dd-card:hover .ds-dd-card-cta {
+      color: #e63946 !important;
+    }
+  
+    .ds-svc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1.1fr;
+      gap: 0;
+    }
+  
+    .ds-svc-bottom,
+    .ds-ind-bottom,
+    .ds-work-bottom {
+      text-align: center;
+      padding: 16px 0 0;
+      margin-top: 20px;
+      border-top: 1px solid rgba(28,28,28,.06);
+    }
+  
+    .ds-svc-bottom a,
+    .ds-ind-bottom a,
+    .ds-work-bottom a {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1c1c1c;
+      text-decoration: none;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color .12s ease;
+    }
+  
+    .ds-svc-bottom a:hover,
+    .ds-ind-bottom a:hover,
+    .ds-work-bottom a:hover {
+      color: #e63946;
+    }
+  
+    .ds-ind-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.2fr;
+      gap: 0;
+    }
+  
+    .ds-work-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+  
+    .ds-work-card {
+      background: #f5f3ee;
+      border-radius: 12px;
+      text-decoration: none !important;
+      color: #1c1c1c !important;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: background .15s ease;
+    }
+  
+    .ds-work-card:hover,
+    .ds-work-card:focus-visible {
+      background: #edeae2;
+    }
+  
+    .ds-work-card:focus-visible {
+      outline: 2px solid rgba(28,28,28,.3);
+      outline-offset: 2px;
+    }
+  
+    .ds-work-card-img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
+    }
+  
+    .ds-work-card-body {
+      padding: 18px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+  
+    .ds-work-card-label {
+      font-size: 10px !important;
+      font-weight: 600 !important;
+      letter-spacing: .12em !important;
+      text-transform: uppercase !important;
+      color: #e63946 !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+    }
+  
+    .ds-work-card-title {
+      font-size: 15px !important;
+      font-weight: 700 !important;
+      line-height: 1.3 !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+    }
+  
+    .ds-work-card-desc {
+      font-size: 12.5px !important;
+      color: rgba(28,28,28,.55) !important;
+      line-height: 1.5 !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+      flex: 1;
+    }
+  
+    .ds-work-card-cta {
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      color: #1c1c1c !important;
+      font-family: inherit !important;
+      margin: 0 !important;
+      transition: color .12s ease;
+    }
+  
+    .ds-work-card:hover .ds-work-card-cta {
+      color: #e63946 !important;
+    }
+  
+    .ds-res-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.2fr;
+      gap: 0;
+    }
+  
+    .ds-dd-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9990;
+      display: none;
+    }
+  
+    .ds-dd-overlay.active {
+      display: block;
+    }
+  
+    .ds-mobile-menu,
+    .ds-mobile-overlay {
+      display: none !important;
+    }
+  
+    .master-navigation .w-dropdown,
+    .master-navigation .w-dropdown.w--open {
+      position: static !important;
+      z-index: auto !important;
+      overflow: visible !important;
+      transition: none !important;
+      animation: none !important;
+    }
+  
+    .master-navigation .w-dropdown-toggle {
+      pointer-events: auto !important;
+      transition: none !important;
+      animation: none !important;
+    }
+  
+    .master-navigation .w-dropdown-list,
+    .master-navigation .w-dropdown.w--open .w-dropdown-list,
+    .master-navigation .w-dropdown-list.w--open {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+      min-height: 0 !important;
+      max-height: 0 !important;
+      overflow: hidden !important;
+      position: absolute !important;
+      pointer-events: none !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      transition: none !important;
+      animation: none !important;
+      transform: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      border: none !important;
+    }
+  
+    .ds-nav-cta {
+      display: inline-flex !important;
+      align-items: center !important;
+      padding: 10px 22px !important;
+      background: #e63946 !important;
+      color: #fff !important;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      font-family: inherit !important;
+      text-decoration: none !important;
+      border-radius: 100px !important;
+      transition: background .15s ease, transform .1s ease !important;
+      white-space: nowrap !important;
+      letter-spacing: .01em !important;
+      -webkit-font-smoothing: antialiased !important;
+      margin-left: auto !important;
+    }
+  
+    .ds-nav-cta:hover {
+      background: #cf2f3d !important;
+      transform: translateY(-1px) !important;
+    }
+  
+    @media (max-width: 1024px) {
+      .ds-dd-panel,
+      .ds-dd-overlay {
+        display: none !important;
+      }
+  
+      .ds-mobile-menu {
+        display: none !important;
+        position: fixed;
+        left: 16px;
+        right: 16px;
+        z-index: 10020;
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 20px 50px rgba(0,0,0,.12);
+        padding: 18px 18px 20px;
+        max-height: calc(100vh - 100px);
+        overflow-y: auto;
+      }
+  
+      .ds-mobile-menu.open {
+        display: block !important;
+      }
+  
+      .ds-mobile-overlay {
+        display: none !important;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,.12);
+        z-index: 10010;
+      }
+  
+      .ds-mobile-overlay.open {
+        display: block !important;
+      }
+  
+      .ds-mobile-menu-topbar {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 6px;
+      }
+  
+      .ds-mobile-close {
+        appearance: none;
+        background: none;
+        border: 0;
+        padding: 6px 4px;
+        color: #1c1c1c;
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+      }
+  
+      .ds-mobile-close:hover {
+        color: #e63946;
+      }
+  
+      .ds-mobile-section {
+        border-bottom: 1px solid rgba(28,28,28,.08);
+        padding: 4px 0;
+      }
+  
+      .ds-mobile-section:last-child {
+        border-bottom: none;
+      }
+  
+      .ds-mobile-toggle {
+        width: 100%;
+        background: none;
+        border: 0;
+        padding: 14px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font: inherit;
+        font-size: 15px;
+        font-weight: 600;
+        color: #1c1c1c;
+        cursor: pointer;
+      }
+  
+      .ds-mobile-toggle span:last-child {
+        font-size: 18px;
+        line-height: 1;
+      }
+  
+      .ds-mobile-submenu {
+        display: none;
+        padding: 0 0 10px;
+      }
+  
+      .ds-mobile-submenu.open {
+        display: block;
+      }
+  
+      .ds-mobile-submenu a,
+      .ds-mobile-link {
+        display: block;
+        text-decoration: none;
+        color: #1c1c1c;
+        padding: 10px 0;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+  
+      .ds-mobile-submenu a:hover,
+      .ds-mobile-link:hover {
+        color: #e63946;
+      }
+  
+      .ds-mobile-submenu-bottom {
+        text-align: center;
+        padding: 14px 0 0;
+        margin-top: 12px;
+        border-top: 1px solid rgba(28,28,28,.08);
+      }
+  
+      .ds-mobile-submenu-bottom a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #1c1c1c;
+        text-decoration: none;
+        transition: color .12s ease;
+      }
+  
+      .ds-mobile-submenu-bottom a:hover {
+        color: #e63946;
+      }
+  
+      .ds-mobile-cta-wrap {
+        padding-top: 16px;
+        text-align: center;
+      }
+  
+      .ds-mobile-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 20px;
+        background: #e63946;
+        color: #fff !important;
+        text-decoration: none;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+  
+      .ds-mobile-cta:hover {
+        background: #cf2f3d;
+      }
+    }
+  </style>
+  
+  <div class="ds-dd-panel" id="dsSvcPanel" role="region" aria-label="Services menu">
+    <div class="ds-dd-inner">
+      <div class="ds-svc-grid">
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">Digital Marketing</div>
+          <a href="/services/seo-agency-singapore" class="ds-dd-link">SEO</a>
+          <a href="/services/ai-seo-agency-singapore" class="ds-dd-link">AI SEO</a>
+          <a href="/services/digital-marketing-agency-singapore" class="ds-dd-link">Digital Marketing</a>
+          <a href="/services/google-ads-marketing-agency-singapore" class="ds-dd-link">Google Ads</a>
+          <a href="/services/programmatic-advertising-agency-singapore" class="ds-dd-link">Programmatic Advertising</a>
+          <a href="/services/linkedin-marketing-agency-singapore" class="ds-dd-link">Linkedin Marketing</a>
+          <a href="/services/social-media-marketing-agency-singapore" class="ds-dd-link">Social Media Marketing</a>
+          <a href="/services/data-analytics-agency-singapore" class="ds-dd-link">Data Analytics</a>
+          <a href="/services/conversion-rate-optimisation-agency-singapore" class="ds-dd-link">Conversion Rate Optimisation</a>
+          <a href="/services/shopify-ecommerce-marketing-agency-singapore" class="ds-dd-link">E-Commerce / Shopify</a>
+        </div>
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">Content & Brand</div>
+          <a href="/services/content-marketing-agency-singapore" class="ds-dd-link">Content Marketing</a>
+          <a href="/services/branding-communications-agency-singapore" class="ds-dd-link">Branding & Communications</a>
+        </div>
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">Transformation</div>
+          <a href="/services/ai-development-consultancy-singapore" class="ds-dd-link">AI Development & Consultancy</a>
+          <a href="/services/digital-transformation-consultancy-singapore" class="ds-dd-link">Digital Transformation</a>
+          <a href="/services/marketing-automation-agency-singapore" class="ds-dd-link">Marketing Automation</a>
+        </div>
+        <div class="ds-dd-feat">
+          <div class="ds-dd-feat-label">Featured</div>
+          <a href="/case-studies/ai-rudder" class="ds-dd-card">
+            <div class="ds-dd-card-stat">795% more leads</div>
+            <div class="ds-dd-card-desc">How we engineered fundable growth for a Singapore AI startup in under four months.</div>
+            <img src="https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/699ef545a0911bfa0bfa4f82_airudder.jpg" alt="AI Rudder case study" class="ds-dd-card-img" loading="lazy">
+            <div class="ds-dd-card-cta">Read case study →</div>
+          </a>
+        </div>
+      </div>
+      <div class="ds-svc-bottom"><a href="/services">View all services →</a></div>
+    </div>
+  </div>
+  
+  <div class="ds-dd-panel" id="dsIndPanel" role="region" aria-label="Industries menu">
+    <div class="ds-dd-inner">
+      <div class="ds-ind-grid">
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">Industries</div>
+          <a href="/services/saas-marketing-agency-singapore" class="ds-dd-link">SaaS Marketing</a>
+          <a href="/services/tech-marketing-agency-singapore" class="ds-dd-link">Tech Marketing</a>
+          <a href="/services/financial-services-fintech-marketing-agency-singapore" class="ds-dd-link">Financial Services &amp; Fintech</a>
+          <a href="/services/real-estate-marketing-agency-singapore" class="ds-dd-link">Real Estate Marketing</a>
+          <a href="/services/b2b-marketing-agency-singapore" class="ds-dd-link">B2B Marketing</a>
+        </div>
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">&nbsp;</div>
+          <a href="/services/luxury-marketing-agency-singapore" class="ds-dd-link">Luxury Marketing</a>
+          <a href="/services/hotel-marketing-agency-singapore" class="ds-dd-link">Hotel Marketing</a>
+          <a href="/services/destination-marketing-agency-singapore" class="ds-dd-link">Destination Marketing</a>
+          <a href="/services/retreat-digital-marketing-agency-singapore" class="ds-dd-link">Retreat Digital Marketing</a>
+          <a href="/services/law-firm-marketing-agency-singapore" class="ds-dd-link">Law Firm Marketing</a>
+        </div>
+        <div class="ds-dd-feat">
+          <div class="ds-dd-feat-label">Featured</div>
+          <a href="/case-studies/unispace" class="ds-dd-card">
+            <div class="ds-dd-card-stat">950+ leads in 90 days</div>
+            <div class="ds-dd-card-desc">How Unispace generated qualified leads within 90 days of entering new markets with Digital Squad.</div>
+            <img src="https://cdn.prod.website-files.com/691200a19424607ff0eac3d5/699b7d898690d355cd286d12_ChatGPT%20Image%20Feb%2023%2C%202026%2C%2006_04_04%20AM.png" alt="Unispace case study" class="ds-dd-card-img" loading="lazy">
+            <div class="ds-dd-card-cta">Read case study →</div>
+          </a>
+        </div>
+      </div>
+      <div class="ds-ind-bottom"><a href="/industries">View all industries →</a></div>
+    </div>
+  </div>
+  
+  <div class="ds-dd-panel" id="dsWorkPanel" role="region" aria-label="Work menu">
+    <div class="ds-dd-inner">
+      <div class="ds-work-grid">
+        <a href="/case-studies/ai-rudder" class="ds-work-card">
+          <img src="https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/699ef545a0911bfa0bfa4f82_airudder.jpg" alt="AI Rudder case study" class="ds-work-card-img" loading="lazy">
+          <div class="ds-work-card-body">
+            <div class="ds-work-card-label">B2B SaaS</div>
+            <div class="ds-work-card-title">AI Rudder — 795% More Leads, $50m Series B</div>
+            <div class="ds-work-card-desc">How we engineered fundable growth for a Singapore AI startup in under four months.</div>
+            <div class="ds-work-card-cta">Read case study →</div>
+          </div>
+        </a>
+        <a href="/case-studies/unispace" class="ds-work-card">
+          <img src="https://cdn.prod.website-files.com/691200a19424607ff0eac3d5/699b7d898690d355cd286d12_ChatGPT%20Image%20Feb%2023%2C%202026%2C%2006_04_04%20AM.png" alt="Unispace case study" class="ds-work-card-img" loading="lazy">
+          <div class="ds-work-card-body">
+            <div class="ds-work-card-label">Design & Construction</div>
+            <div class="ds-work-card-title">Unispace — 950+ Qualified Leads in 90 Days</div>
+            <div class="ds-work-card-desc">How we built a high-velocity lead engine for a global workspace consultancy entering new markets.</div>
+            <div class="ds-work-card-cta">Read case study →</div>
+          </div>
+        </a>
+        <a href="/case-studies/msa-safety" class="ds-work-card">
+          <img src="https://cdn.prod.website-files.com/691200a19424607ff0eac3d5/699cce670e2d3b6d6f409eb2_ChatGPT%20Image%20Feb%2024%2C%202026%2C%2006_02_05%20AM.png" alt="MSA Safety case study" class="ds-work-card-img" loading="lazy">
+          <div class="ds-work-card-body">
+            <div class="ds-work-card-label">Industrial Safety</div>
+            <div class="ds-work-card-title">MSA Safety — 42 Enterprise SQLs, 240% Above Target</div>
+            <div class="ds-work-card-desc">How we filled an APAC enterprise pipeline in 60 days using precision LinkedIn ABM.</div>
+            <div class="ds-work-card-cta">Read case study →</div>
+          </div>
+        </a>
+        <a href="/case-studies/insurediy" class="ds-work-card">
+          <img src="https://cdn.prod.website-files.com/691200a19424607ff0eac3d5/699ccf3433dada30e63abb10_ChatGPT%20Image%20Feb%2024%2C%202026%2C%2006_05_27%20AM.png" alt="InsureDIY case study" class="ds-work-card-img" loading="lazy">
+          <div class="ds-work-card-body">
+            <div class="ds-work-card-label">Insurance & Fintech</div>
+            <div class="ds-work-card-title">InsureDIY — 13% Conversion Rate, 4× Industry Benchmark</div>
+            <div class="ds-work-card-desc">How we rebuilt a Singapore insurance SEM account around conversion precision, not traffic volume.</div>
+            <div class="ds-work-card-cta">Read case study →</div>
+          </div>
+        </a>
+      </div>
+      <div class="ds-work-bottom"><a href="/case-studies">View all case studies →</a></div>
+    </div>
+  </div>
+  
+  <div class="ds-dd-panel" id="dsResPanel" role="region" aria-label="Resources menu">
+    <div class="ds-dd-inner">
+      <div class="ds-res-grid">
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">Resources</div>
+          <a href="/blog" class="ds-dd-link">Insights & Articles</a>
+          <a href="/case-studies" class="ds-dd-link">Case Studies</a>
+        </div>
+        <div class="ds-dd-col">
+          <div class="ds-dd-heading">Company</div>
+          <a href="/about" class="ds-dd-link">About Digital Squad</a>
+          <a href="/contact-us" class="ds-dd-link">Contact Us</a>
+        </div>
+        <div class="ds-dd-feat">
+          <div class="ds-dd-feat-label">Latest from the Blog</div>
+          <a href="/blog" class="ds-dd-card">
+            <div class="ds-dd-card-title">Digital Marketing Insights</div>
+            <div class="ds-dd-card-desc">Expert strategies on SEO, paid media, AI, and growth marketing from Singapore's leading digital agency.</div>
+            <div class="ds-dd-card-cta">Browse all articles →</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="ds-dd-overlay" id="dsDdOverlay"></div>
+  <div class="ds-mobile-overlay" id="dsMobileOverlay"></div>
+  
+  <div class="ds-mobile-menu" id="dsMobileMenu">
+    <div class="ds-mobile-menu-topbar">
+      <button class="ds-mobile-close" id="dsMobileClose" type="button" aria-label="Close menu">×</button>
+    </div>
+  
+    <div class="ds-mobile-section">
+      <button class="ds-mobile-toggle" type="button">
+        <span>Services</span>
+        <span>+</span>
+      </button>
+      <div class="ds-mobile-submenu">
+        <a href="/services/seo-agency-singapore">SEO</a>
+        <a href="/services/ai-seo-agency-singapore">AI SEO</a>
+        <a href="/services/google-ads-marketing-agency-singapore">Google Ads</a>
+        <a href="/services/programmatic-advertising-agency-singapore">Programmatic Advertising</a>
+        <a href="/services/linkedin-marketing-agency-singapore">Linkedin Marketing</a>
+        <a href="/services/social-media-marketing-agency-singapore">Social Media Marketing</a>
+        <a href="/services/data-analytics-agency-singapore">Data Analytics</a>
+        <a href="/services/conversion-rate-optimisation-agency-singapore">Conversion Rate Optimisation</a>
+        <a href="/services/shopify-ecommerce-marketing-agency-singapore">E-Commerce / Shopify</a>
+        <a href="/services/content-marketing-agency-singapore">Content Marketing</a>
+        <a href="/services/branding-communications-agency-singapore">Branding & Communications</a>
+        <a href="/services/ai-development-consultancy-singapore">AI Development & Consultancy</a>
+        <a href="/services/digital-transformation-consultancy-singapore">Digital Transformation</a>
+        <a href="/services/marketing-automation-agency-singapore">Marketing Automation</a>
+  
+        <div class="ds-mobile-submenu-bottom">
+          <a href="/services">View all services →</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="ds-mobile-section">
+      <button class="ds-mobile-toggle" type="button">
+        <span>Industries</span>
+        <span>+</span>
+      </button>
+      <div class="ds-mobile-submenu">
+        <a href="/services/saas-marketing-agency-singapore">SaaS Marketing</a>
+        <a href="/services/tech-marketing-agency-singapore">Tech Marketing</a>
+        <a href="/services/financial-services-fintech-marketing-agency-singapore">Financial Services &amp; Fintech</a>
+        <a href="/services/real-estate-marketing-agency-singapore">Real Estate Marketing</a>
+        <a href="/services/b2b-marketing-agency-singapore">B2B Marketing</a>
+        <a href="/services/luxury-marketing-agency-singapore">Luxury Marketing</a>
+        <a href="/services/hotel-marketing-agency-singapore">Hotel Marketing</a>
+        <a href="/services/destination-marketing-agency-singapore">Destination Marketing</a>
+        <a href="/services/retreat-digital-marketing-agency-singapore">Retreat Digital Marketing</a>
+        <a href="/services/law-firm-marketing-agency-singapore">Law Firm Marketing</a>
+  
+        <div class="ds-mobile-submenu-bottom">
+          <a href="/industries">View all industries →</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="ds-mobile-section">
+      <button class="ds-mobile-toggle" type="button">
+        <span>Work</span>
+        <span>+</span>
+      </button>
+      <div class="ds-mobile-submenu">
+        <a href="/case-studies">View all case studies</a>
+        <a href="/case-studies/ai-rudder">AI Rudder</a>
+        <a href="/case-studies/unispace">Unispace</a>
+        <a href="/case-studies/msa-safety">MSA Safety</a>
+        <a href="/case-studies/insurediy">InsureDIY</a>
+      </div>
+    </div>
+  
+    <div class="ds-mobile-section">
+      <button class="ds-mobile-toggle" type="button">
+        <span>Resources</span>
+        <span>+</span>
+      </button>
+      <div class="ds-mobile-submenu">
+        <a href="/blog">Insights &amp; Articles</a>
+        <a href="/case-studies">Case Studies</a>
+        <a href="/about">About Digital Squad</a>
+        <a href="/contact-us">Contact Us</a>
+      </div>
+    </div>
+  
+    <div class="ds-mobile-section">
+      <a class="ds-mobile-link" href="/about">About</a>
+    </div>
+  
+    <div class="ds-mobile-cta-wrap">
+      <a class="ds-mobile-cta" href="/contact-us">Get a Proposal</a>
+    </div>
+  </div>
+  
+  </div></nav><div class="code-embed-12 w-embed"><a href="/contact-us" class="ds-nav-cta">Get a Proposal</a>
+
+<style>
+.ds-nav-cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+
+  /* slightly larger */
+  padding:14px 18px;
+
+  background:#ed264b;
+  color:#fff;
+
+  font-family:inherit;
+  font-size:15px;
+  font-weight:600;
+  line-height:1;
+  text-decoration:none;
+  letter-spacing:.01em;
+  white-space:nowrap;
+
+  border-radius:16px;
+  border:1px solid #d6d1c8;
+
+  flex:0 0 auto;
+  margin-left:auto;
+
+  transition:background .2s ease, transform .1s ease;
+}
+
+.ds-nav-cta:hover{
+  background:#ed264b;
+  transform:translateY(-1px);
+}
+</style></div></div></div></div>

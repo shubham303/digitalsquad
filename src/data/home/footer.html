@@ -1,0 +1,465 @@
+<div class="w-embed"><style>
+  .dg-footer {
+    font-family: 'IBM Plex Sans Variable', 'IBM Plex Sans', sans-serif;
+    background: #E2DDD6;
+    color: #1a1a1a;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .dg-footer * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  .dg-footer a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s, opacity 0.2s;
+  }
+
+  .dg-footer-main {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 0.7fr 0.85fr 1.1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem 3rem;
+    gap: 3.5rem;
+    align-items: start;
+  }
+
+  .dg-footer-brand,
+  .dg-footer-col {
+    min-width: 0;
+  }
+
+  .dg-footer-brand .brand-logo {
+    height: 50px;
+    width: auto;
+    max-width: 240px;
+    margin-bottom: 0.75rem;
+  }
+
+  .dg-footer-brand .brand-tagline,
+  .dg-footer-brand .brand-address,
+  .dg-footer-brand .brand-email a,
+  .dg-footer-col ul li a,
+  .dg-footer-social-link {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: rgba(26,26,26,.78);
+    line-height: 1.6;
+  }
+
+  .dg-footer-brand .brand-tagline,
+  .dg-footer-brand .brand-address {
+    margin-bottom: 1.5rem;
+  }
+
+  .dg-footer-brand .brand-address {
+    line-height: 1.7;
+  }
+
+  .dg-footer-brand .brand-email a:hover,
+  .dg-footer-col ul li a:hover,
+  .dg-footer-social-link:hover,
+  .dg-footer-back-top a:hover {
+    color: rgba(26,26,26,1);
+    opacity: 1;
+  }
+
+  .dg-footer-heading,
+  .dg-footer-col .sub-heading {
+    font-family: var(--_🔠-typography---font-family--h4), 'IBM Plex Serif', serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    line-height: 1.2;
+    color: #ed264b;
+    white-space: nowrap;
+  }
+
+  .dg-footer-heading {
+    margin-bottom: 1.25rem;
+  }
+
+  .dg-footer-col .sub-heading {
+    margin-top: 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .dg-footer-col ul {
+    list-style: none;
+  }
+
+  .dg-footer-col ul li {
+    margin-bottom: 0.6rem;
+  }
+
+  .dg-footer-divider {
+    width: 100%;
+    height: 1px;
+    background: #ccc7bf;
+  }
+
+  .dg-footer-socials-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+
+  .dg-footer-social-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .dg-footer-social-link svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+
+  .dg-footer-back-top {
+    text-align: center;
+    padding: 1.25rem 2rem;
+  }
+
+  .dg-footer-back-top a {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: rgba(26,26,26,.78);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .dg-footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 2.5rem;
+  }
+
+  .dg-footer-bottom .copyright {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: rgba(26,26,26,.62);
+  }
+
+  .dg-footer-bottom .copyright strong {
+    font-weight: 600;
+    color: rgba(26,26,26,1);
+  }
+
+  @media (max-width: 1024px) {
+    .dg-footer-main {
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .dg-footer-brand {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .dg-footer-main {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      padding: 3rem 1.5rem 2rem;
+    }
+
+    .dg-footer-socials-row {
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+
+    .dg-footer-bottom {
+      flex-direction: column;
+      text-align: center;
+      gap: 1rem;
+      padding: 1.5rem;
+    }
+  }
+</style>
+
+<div class="dg-footer">
+  <div class="dg-footer-main">
+    <div class="dg-footer-brand">
+      <img src="https://cdn.prod.website-files.com/6912009f9424607ff0eac2fa/699532c76e46c71b51ac3165_Horizontal%20-%20DS%20black.png" alt="Digital Squad" class="brand-logo">
+      <div class="brand-tagline">Singapore's Leading Digital Marketing and AI Development Agency</div>
+      <div class="brand-address">Level 5,<br>51 Bras Basah Road<br>Singapore 189554</div>
+      <div class="brand-email"><a href="mailto:hello@digitalsquad.com.sg">hello@digitalsquad.com.sg</a></div>
+    </div>
+
+    <div class="dg-footer-col">
+      <div class="dg-footer-heading">Solutions</div>
+      <ul>
+        <li><a href="/services/seo-agency-singapore">SEO</a></li>
+        <li><a href="/services/google-ads-marketing-agency-singapore">Google Ads</a></li>
+        <li><a href="/services/social-media-marketing-agency-singapore">Social Media Marketing</a></li>
+        <li><a href="/services/content-marketing-agency-singapore">Content Marketing</a></li>
+        <li><a href="/services/conversion-rate-optimisation-agency-singapore">Conversion Rate Optimisation</a></li>
+        <li><a href="/services/programmatic-advertising-agency-singapore">Programmatic Advertising</a></li>
+        <li><a href="/services/marketing-automation-agency-singapore">Marketing Automation</a></li>
+        <li><a href="/services/data-analytics-agency-singapore">Data Analytics</a></li>
+        <li><a href="/services/ai-development-consultancy-singapore">AI Development &amp; Consultancy</a></li>
+      </ul>
+    </div>
+
+    <div class="dg-footer-col">
+      <div class="dg-footer-heading">Locations</div>
+      <ul>
+        <li><a href="/new-zealand">New Zealand</a></li>
+        <li><a href="/indonesia">Indonesia</a></li>
+        <li><a href="#">Hong Kong</a></li>
+      </ul>
+    </div>
+
+    <div class="dg-footer-col">
+      <div class="dg-footer-heading">Company</div>
+      <ul>
+        <li><a href="/about">About Digital Squad</a></li>
+        <li><a href="/contact-us">Contact Us</a></li>
+      </ul>
+      <div class="sub-heading">Resources</div>
+      <ul>
+        <li><a href="/blogs">Insights &amp; Articles</a></li>
+        <li><a href="/case-studies">Case Studies</a></li>
+      </ul>
+    </div>
+
+    <div class="dg-footer-col">
+      <div class="dg-footer-heading">Legal &amp; Terms Compliance</div>
+      <ul>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
+        <li><a href="/terms-of-service">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="dg-footer-divider"></div>
+
+  <div class="dg-footer-socials-row">
+    <a href="https://www.facebook.com/digitalsquadNZ" target="_blank" rel="noopener noreferrer" class="dg-footer-social-link" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      Facebook
+    </a>
+    <a href="https://www.instagram.com/digitalsquad.co/" target="_blank" rel="noopener noreferrer" class="dg-footer-social-link" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      Instagram
+    </a>
+    <a href="https://www.linkedin.com/company/digital-squad-au/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="dg-footer-social-link" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      LinkedIn
+    </a>
+  </div>
+
+  <div class="dg-footer-back-top"><a href="#top">&uarr; Back to Top</a></div>
+  <div class="dg-footer-divider"></div>
+  <div class="dg-footer-bottom"><p class="copyright">Copyright &copy; 2026 <strong>Digital Squad</strong>. All rights reserved.</p></div>
+</div></div>
+
+
+
+
+
+
+<style>
+  .dg-footer {
+    font-family: 'IBM Plex Sans Variable', 'IBM Plex Sans', sans-serif !important;
+    background: #E2DDD6 !important;
+    color: #1a1a1a !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .dg-footer * {
+    box-sizing: border-box;
+  }
+
+  .dg-footer a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s, opacity 0.2s;
+  }
+
+  .dg-footer-main {
+    display: grid !important;
+    grid-template-columns: 1.35fr 1fr 0.7fr 0.85fr 1.1fr !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 4rem 2rem 3rem !important;
+    gap: 3.5rem !important;
+    align-items: start !important;
+  }
+
+  .dg-footer-brand {
+    min-width: 0 !important;
+  }
+
+  .dg-footer-brand .brand-logo {
+    height: 50px !important;
+    width: auto !important;
+    max-width: 240px !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .dg-footer-brand .brand-tagline,
+  .dg-footer-brand .brand-address,
+  .dg-footer-brand .brand-email a,
+  .dg-footer-col ul li a,
+  .dg-footer-social-link {
+    font-size: 0.9rem !important;
+    font-weight: 400 !important;
+    color: rgba(26,26,26,.78) !important;
+    line-height: 1.6 !important;
+  }
+
+  .dg-footer-brand .brand-tagline,
+  .dg-footer-brand .brand-address {
+    margin-bottom: 1.5rem !important;
+  }
+
+  .dg-footer-col,
+  .dg-footer-brand {
+    min-width: 0 !important;
+  }
+
+  .dg-footer .dg-footer-heading,
+  .dg-footer .dg-footer-col .sub-heading {
+    font-family: var(--_🔠-typography---font-family--h4), 'IBM Plex Serif', serif !important;
+    font-size: 0.75rem !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.14em !important;
+    line-height: 1.2 !important;
+    color: #ed264b !important;
+    white-space: nowrap !important;
+  }
+
+  .dg-footer .dg-footer-heading {
+    margin-bottom: 1.25rem !important;
+  }
+
+  .dg-footer .dg-footer-col .sub-heading {
+    margin-top: 1.75rem !important;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .dg-footer-col ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .dg-footer-col ul li {
+    margin-bottom: 0.6rem !important;
+  }
+
+  .dg-footer-divider {
+    width: 100% !important;
+    height: 1px !important;
+    background: #ccc7bf !important;
+  }
+
+  .dg-footer-socials-row {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 2.5rem !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 2rem !important;
+  }
+
+  .dg-footer-social-link {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+  }
+
+  .dg-footer-social-link svg {
+    width: 20px !important;
+    height: 20px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .dg-footer-back-top {
+    text-align: center !important;
+    padding: 1.25rem 2rem !important;
+  }
+
+  .dg-footer-back-top a {
+    font-size: 0.85rem !important;
+    font-weight: 400 !important;
+    color: rgba(26,26,26,.78) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.35rem !important;
+  }
+
+  .dg-footer-bottom {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 1.5rem 2rem 2.5rem !important;
+  }
+
+  .dg-footer-bottom .copyright {
+    font-size: 0.85rem !important;
+    font-weight: 400 !important;
+    color: rgba(26,26,26,.62) !important;
+  }
+
+  .dg-footer-bottom .copyright strong {
+    font-weight: 600 !important;
+    color: rgba(26,26,26,1) !important;
+  }
+
+  @media (max-width: 1024px) {
+    .dg-footer-main {
+      grid-template-columns: 1fr 1fr !important;
+      gap: 2.5rem !important;
+    }
+
+    .dg-footer-brand {
+      grid-column: 1 / -1 !important;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .dg-footer-main {
+      grid-template-columns: 1fr !important;
+      gap: 2.5rem !important;
+      padding: 3rem 1.5rem 2rem !important;
+    }
+
+    .dg-footer-socials-row {
+      flex-wrap: wrap !important;
+      gap: 1.5rem !important;
+      justify-content: center !important;
+    }
+
+    .dg-footer-bottom {
+      flex-direction: column !important;
+      text-align: center !important;
+      gap: 1rem !important;
+      padding: 1.5rem !important;
+    }
+  }
+</style>
